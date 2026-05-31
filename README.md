@@ -3,8 +3,8 @@
   <h1>随风画布 · Suifeng Canvas</h1>
   <h3>基于节点画布的 AI 分镜工作台，一站式完成图片生成、编辑与分镜流程</h3>
 
-  [![Release](https://img.shields.io/github/v/release/rickSF/Storyboard-Copilot?style=flat&color=blue)](https://github.com/rickSF/Storyboard-Copilot/releases/latest)
-  [![License](https://img.shields.io/github/license/rickSF/Storyboard-Copilot?style=flat)](./LICENSE)
+  [![Release](https://img.shields.io/github/v/release/rickSF/Suifeng-Canvas?style=flat&color=blue)](https://github.com/rickSF/Suifeng-Canvas/releases/latest)
+  [![License](https://img.shields.io/github/license/rickSF/Suifeng-Canvas?style=flat)](./LICENSE)
 </div>
 
 ---
@@ -21,7 +21,7 @@
 
 Windows 请下载 `.exe`，macOS 请下载 `.dmg`
 
-[![Download Latest Release](https://img.shields.io/github/v/release/rickSF/Storyboard-Copilot?style=for-the-badge&color=blue&label=立即下载)](https://github.com/rickSF/Storyboard-Copilot/releases/latest)
+[![Download Latest Release](https://img.shields.io/github/v/release/rickSF/Suifeng-Canvas?style=for-the-badge&color=blue&label=立即下载)](https://github.com/rickSF/Suifeng-Canvas/releases/latest)
 
 > Windows 用户若启动时报错，请先安装 [WebView2 运行时](https://developer.microsoft.com/zh-cn/Microsoft-edge/webview2#download)
 
