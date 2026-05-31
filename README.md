@@ -1,9 +1,8 @@
 <div align="center">
-  <img src="./src-tauri/icons/128x128@2x.png" width="100" height="100" alt="随风画布">
-  <h1>随风画布</h1>
+  <img src="./docs/imgs/readme/logo.png" width="120" height="120" alt="随风画布">
+  <h1>随风画布 · Suifeng Canvas</h1>
   <h3>基于节点画布的 AI 分镜工作台，一站式完成图片生成、编辑与分镜流程</h3>
 
-  [![Bilibili](https://img.shields.io/badge/bilibili-Ai__随风-00AEEC?logo=bilibili)](https://space.bilibili.com/3546731499228115)
   [![Release](https://img.shields.io/github/v/release/rickSF/Storyboard-Copilot?style=flat&color=blue)](https://github.com/rickSF/Storyboard-Copilot/releases/latest)
   [![License](https://img.shields.io/github/license/rickSF/Storyboard-Copilot?style=flat)](./LICENSE)
 </div>
